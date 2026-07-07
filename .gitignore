@@ -1,0 +1,30 @@
+## ── .NET ────────────────────────────────────────────────────
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.userprefs
+.idea/
+
+## ── EF Core migrations — keep in source control ─────────────
+# (do NOT ignore Migrations/)
+
+## ── Docker / Environment ─────────────────────────────────────
+.env
+!.env.example
+
+## ── Node / React ─────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+## ── OS ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/

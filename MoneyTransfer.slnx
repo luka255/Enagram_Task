@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MoneyTransfer.Application/MoneyTransfer.Application.csproj" />
+    <Project Path="src/MoneyTransfer.Domain/MoneyTransfer.Domain.csproj" />
+    <Project Path="src/MoneyTransfer.Infrastructure/MoneyTransfer.Infrastructure.csproj" />
+    <Project Path="src/MoneyTransfer.WebAPI/MoneyTransfer.WebAPI.csproj" />
+  </Folder>
+</Solution>
