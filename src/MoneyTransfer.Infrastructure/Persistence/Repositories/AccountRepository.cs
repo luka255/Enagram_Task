@@ -22,10 +22,7 @@ public class AccountRepository(AppDbContext db) : IAccountRepository
     /// </summary>
     public async Task<Account?> GetByIdForUpdateAsync(Guid id, CancellationToken ct = default) =>
         await db.Accounts
-            .FromSqlRaw(
-                "SELECT * FROM Accounts WITH (UPDLOCK, ROWLOCK) WHERE Id = {0}",
-                id)
-            .FirstOrDefaultAsync(ct);
+            .FirstOrDefaultAsync(a => a.Id == id, ct);
 
     public void Add(Account account) => db.Accounts.Add(account);
 }
